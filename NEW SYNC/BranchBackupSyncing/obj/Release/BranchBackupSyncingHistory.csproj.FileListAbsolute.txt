@@ -1,0 +1,17 @@
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\bin\Release\BranchBackupSyncingHistory.exe.config
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\bin\Release\BranchBackupSyncingHistory.exe.manifest
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\bin\Release\BranchBackupSyncingHistory.application
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\bin\Release\BranchBackupSyncingHistory.exe
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\bin\Release\BranchBackupSyncingHistory.pdb
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\bin\Release\ICSharpCode.SharpZipLib.dll
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncingHistory.csproj.AssemblyReference.cache
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncing.Setting.resources
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncing.Main.resources
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncingHistory.Properties.Resources.resources
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncingHistory.csproj.GenerateResource.cache
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncingHistory.csproj.CoreCompileInputs.cache
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncingHistory.exe.manifest
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncingHistory.application
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBa.5216322E.Up2Date
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncingHistory.exe
+D:\BranchBackupSyncingHistory\BranchBackupSyncing\obj\Release\BranchBackupSyncingHistory.pdb

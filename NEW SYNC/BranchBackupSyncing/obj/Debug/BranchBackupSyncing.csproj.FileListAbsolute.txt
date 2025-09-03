@@ -1,0 +1,17 @@
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\bin\Debug\BranchBackupSyncing.exe.config
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\bin\Debug\BranchBackupSyncing.exe.manifest
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\bin\Debug\BranchBackupSyncing.application
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\bin\Debug\BranchBackupSyncing.exe
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\bin\Debug\BranchBackupSyncing.pdb
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.Setting.resources
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.Main.resources
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.Properties.Resources.resources
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.csproj.GenerateResource.cache
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.csproj.CoreCompileInputs.cache
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.exe.manifest
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.application
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.csproj.CopyComplete
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.exe
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.pdb
+C:\Users\ASDD5\Desktop\Projects\VS2017\BranchBackupSyncing\BranchBackupSyncing\obj\Debug\BranchBackupSyncing.csprojAssemblyReference.cache
